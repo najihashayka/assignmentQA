@@ -1,0 +1,35 @@
+npx playwright test --grep "Valid login" --headed --project=chromium
+1. تسجيل دخول صحيح (ينجح ويفتح الصفحة التالية):
+  
+
+  npx playwright test --
+  2. كلمة مرور خاطئة بيظهر رسالة خطأ):
+
+
+npx playwright test --grep "Empty username" --headed --project=chromium
+3. اسم مستخدم فارغ (يظهر رسالة خطأ):
+
+
+npx playwright test --grep "Empty password" --headed --project=chromium
+4. كلمة مرور فارغة (يظهر رسالة خطأ مختلفة):
+
+
+
+npx playwright test --grep "Locked out user" --headed --project=chromium
+5. مستخدم محظور (رسالة خطأ خاصة):
+
+
+npx playwright test --grep "Invalid username
+6. اسم مستخدم خاطئ:
+
+
+npx playwright test --grep "
+7.  الحقلين فارغين:
+
+
+npx playwright test --grep "UI Elements Visibility" --headed --project=chromium
+8. التحقق من أنو الصفحة بتشتغل وبشوفها
+
+
+npx playwright test tests/login.spec.js --headed --project=chromium 
+9. تشغيل كل التستات مع بعض 
